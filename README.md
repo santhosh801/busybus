@@ -205,4 +205,5 @@ Refer to `ASSUMPTIONS.md` for a highly granular inventory of all physical, techn
 Refer to the dedicated **Future Extensibility** section inside `ARCHITECTURE.md` to review systematic strategies for scaling the grid, charging dynamics, electricity cost parameters, and driver shift constraints.
 #   b u s y b u s  
  #   b u s y b u s  
+ #   b u s y b u s  
  
