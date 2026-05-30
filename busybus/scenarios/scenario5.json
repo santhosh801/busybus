@@ -1,0 +1,55 @@
+{
+  "id": "scenario_5",
+  "name": "Benchmark Scenario 5 (Worst Case Convergence)",
+  "description": "Stress-tests the resolver heuristics by routing multiple buses from both directions and operators to arrive at Station B simultaneously.",
+  "route": {
+    "id": "BLR-KOC-MAIN",
+    "name": "Bengaluru-Kochi Express Highway",
+    "stops": ["Bengaluru", "A", "B", "C", "D", "Kochi"],
+    "segments": [
+      {"origin": "Bengaluru", "destination": "A", "distance_km": 100.0, "average_speed_kmh": 60.0},
+      {"origin": "A", "destination": "B", "distance_km": 120.0, "average_speed_kmh": 60.0},
+      {"origin": "B", "destination": "C", "distance_km": 100.0, "average_speed_kmh": 60.0},
+      {"origin": "C", "destination": "D", "distance_km": 120.0, "average_speed_kmh": 60.0},
+      {"origin": "D", "destination": "Kochi", "distance_km": 100.0, "average_speed_kmh": 60.0}
+    ]
+  },
+  "stations": [
+    {"station_id": "Bengaluru", "station_name": "Bengaluru Terminal", "charger_count": 0, "route_position": 0.0},
+    {"station_id": "A", "station_name": "Station A Stopover", "charger_count": 1, "route_position": 100.0},
+    {"station_id": "B", "station_name": "Station B Stopover", "charger_count": 1, "route_position": 220.0},
+    {"station_id": "C", "station_name": "Station C Stopover", "charger_count": 1, "route_position": 320.0},
+    {"station_id": "D", "station_name": "Station D Stopover", "charger_count": 1, "route_position": 440.0},
+    {"station_id": "Kochi", "station_name": "Kochi Terminal", "charger_count": 0, "route_position": 540.0}
+  ],
+  "operators": [
+    {"operator_id": "kpn", "name": "KPN Travels", "priority_weight": 1.0},
+    {"operator_id": "freshbus", "name": "FreshBus Electric", "priority_weight": 1.0},
+    {"operator_id": "flixbus", "name": "FlixBus India", "priority_weight": 1.0}
+  ],
+  "buses": [
+    {"bus_id": "BUS-FWD-501", "operator_id": "kpn", "direction": "FORWARD", "departure_time": 480, "priority_level": 1, "battery_capacity_kwh": 300.0, "max_range_km": 240.0, "initial_soc_percent": 100.0},
+    {"bus_id": "BUS-FWD-502", "operator_id": "freshbus", "direction": "FORWARD", "departure_time": 485, "priority_level": 1, "battery_capacity_kwh": 300.0, "max_range_km": 240.0, "initial_soc_percent": 100.0},
+    {"bus_id": "BUS-REV-503", "operator_id": "flixbus", "direction": "REVERSE", "departure_time": 380, "priority_level": 1, "battery_capacity_kwh": 300.0, "max_range_km": 240.0, "initial_soc_percent": 100.0},
+    {"bus_id": "BUS-REV-504", "operator_id": "freshbus", "direction": "REVERSE", "departure_time": 385, "priority_level": 1, "battery_capacity_kwh": 300.0, "max_range_km": 240.0, "initial_soc_percent": 100.0},
+    {"bus_id": "BUS-REV-505", "operator_id": "flixbus", "direction": "REVERSE", "departure_time": 390, "priority_level": 1, "battery_capacity_kwh": 300.0, "max_range_km": 240.0, "initial_soc_percent": 100.0}
+  ],
+  "constraints": {
+    "battery_range": 240.0,
+    "charging_duration": 25.0,
+    "travel_speed": 60.0,
+    "charger_capacity": 150.0
+  },
+  "weights": {
+    "individual": 1.0,
+    "operator": 1.0,
+    "overall": 1.0
+  },
+  "enabled_rules": {
+    "satisfies_range": true,
+    "no_charger_conflict": true,
+    "no_charge_overflow": true,
+    "minimize_delays": true,
+    "operator_fairness": true
+  }
+}

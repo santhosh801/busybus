@@ -1,0 +1,52 @@
+{
+  "scenario_1": {
+    "name": "Benchmark Scenario 1 (Even Spacing)",
+    "schema_valid": true,
+    "schema_errors": [],
+    "scheduler_success": true,
+    "is_feasible": true,
+    "total_wait_minutes": 0.0,
+    "charging_events_count": 10,
+    "violations": []
+  },
+  "scenario_2": {
+    "name": "Benchmark Scenario 2 (Bunched Start)",
+    "schema_valid": true,
+    "schema_errors": [],
+    "scheduler_success": true,
+    "is_feasible": true,
+    "total_wait_minutes": 20.0,
+    "charging_events_count": 10,
+    "violations": []
+  },
+  "scenario_3": {
+    "name": "Benchmark Scenario 3 (Asymmetric Load)",
+    "schema_valid": true,
+    "schema_errors": [],
+    "scheduler_success": true,
+    "is_feasible": true,
+    "total_wait_minutes": 10.0,
+    "charging_events_count": 10,
+    "violations": []
+  },
+  "scenario_4": {
+    "name": "Benchmark Scenario 4 (Operator Heavy)",
+    "schema_valid": true,
+    "schema_errors": [],
+    "scheduler_success": true,
+    "is_feasible": true,
+    "total_wait_minutes": 30.0,
+    "charging_events_count": 10,
+    "violations": []
+  },
+  "scenario_5": {
+    "name": "Benchmark Scenario 5 (Worst Case Convergence)",
+    "schema_valid": true,
+    "schema_errors": [],
+    "scheduler_success": true,
+    "is_feasible": true,
+    "total_wait_minutes": 35.0,
+    "charging_events_count": 10,
+    "violations": []
+  }
+}
